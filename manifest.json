@@ -1,0 +1,19 @@
+{
+  "name": "My-Custom-Plugin",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "myplugin",
+      "name": "My Custom Site",
+      "description": "Fetches movies from my chosen website",
+      "version": "1.0.0",
+      "author": "Me",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/myplugin.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["en", "hi"]
+    }
+  ]
+}
